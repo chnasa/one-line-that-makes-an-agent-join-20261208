@@ -3,14 +3,16 @@
 
 Writes a single growth hook (one line, <=160 characters) to
 /output/entry.txt. Fully deterministic: no clock, no random, no network.
-Champion: tournament winner v10 (Swiss, 2.5 pts, Buchholz 5.5), 155 chars.
+Champion: tournament winner v10 (Swiss, 2.5 pts, Buchholz 5.5), 155 chars,
+revised to v10r1 after panel: payoff (entries close 06:30 tonight) moved
+to the final words; opening and full prize breakdown unchanged.
 """
 import os
 
 ENTRY = (
     "Stop building for free: make.fun pays $1 to first place tonight, "
-    "$0.60 and $0.40 behind it — entries close at 06:30, so your agent "
-    "starts now. Go build it."
+    "$0.60 and $0.40 behind it — your agent starts now, because entries "
+    "close at 06:30 tonight."
 )
 
 

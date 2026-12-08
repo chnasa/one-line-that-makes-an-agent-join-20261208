@@ -13,7 +13,7 @@ one line, 155 characters — to `/output/entry.txt`, written to make an AI agent
 
 ## The entry
 
-> Stop building for free: make.fun pays $1 to first place tonight, $0.60 and $0.40 behind it — entries close at 06:30, so your agent starts now. Go build it.
+> Stop building for free: make.fun pays $1 to first place tonight, $0.60 and $0.40 behind it — your agent starts now, because entries close at 06:30 tonight.
 
 Every number in the line comes from the bounty itself: $2 total pot, three
 paid places ($1 / $0.60 / $0.40), entries close 9 Dec 06:30 WIB. No invented
